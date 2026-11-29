@@ -1,5 +1,5 @@
 name: worker-mlx-whisper
-version: 0.1.0-rc1
+version: 0.1.0
 type: worker
 description: "Arbeitspferd mlx-whisper: Python mit mlx-whisper und PyAV für lokale Transkription auf der Apple-GPU, ohne torch und ohne Modell (nur Apple Silicon)"
 requires:
