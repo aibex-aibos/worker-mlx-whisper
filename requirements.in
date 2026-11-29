@@ -1,0 +1,6 @@
+# Quelle für worker/requirements.lock (nicht ausgewertet).
+# Erzeugt mit MW-Workers/@Tools/lock.py "mlx-whisper==0.4.3" av,
+# danach ohne torch und die Pakete, die nur torch braucht:
+# jinja2, markupsafe, mpmath, networkx, setuptools, sympy, torch.
+mlx-whisper==0.4.3
+av
